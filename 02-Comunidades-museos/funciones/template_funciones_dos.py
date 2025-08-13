@@ -220,6 +220,8 @@ def modularidad_iterativo(A=None,R=None,nombres_s=None):
 
 def test_metpot1():
     import numpy as np
+import utils.transport
+import utils.session
     A = np.array([
    [0, 1, 1, 1, 0, 0, 0, 0],
    [1, 0, 1, 1, 0, 0, 0, 0],
